@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word of the Day</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>Word of the Day</h1>
+      <button id="howToPlayBtn" class="link-btn">How to play</button>
+    </header>
+
+    <section id="homeScreen" class="card">
+      <h2>Daily Challenge</h2>
+      <p id="dailyStatus">One medium-difficulty word. Everyone gets the same word.</p>
+      <button id="dailyBtn" class="primary-btn">Play Daily Challenge</button>
+
+      <div class="divider"></div>
+
+      <h2>Free Play</h2>
+      <p>Unlimited random games.</p>
+      <div class="difficulty-grid">
+        <button class="secondary-btn difficulty-btn" data-difficulty="easy">Easy</button>
+        <button class="secondary-btn difficulty-btn" data-difficulty="medium">Medium</button>
+        <button class="secondary-btn difficulty-btn" data-difficulty="hard">Hard</button>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="hidden">
+      <div class="game-header">
+        <button id="backBtn" class="link-btn">← Home</button>
+        <p id="modeLabel"></p>
+      </div>
+
+      <div id="board" class="board" aria-label="Game board"></div>
+      <p id="message" class="message"></p>
+      <div id="keyboard" class="keyboard"></div>
+
+      <div id="resultActions" class="result-actions hidden">
+        
+        <button id="newGameBtn" class="primary-btn">Play Next Game</button>
+      </div>
+    </section>
+
+    <dialog id="howToPlayDialog">
+      <h2>How to play</h2>
+      <p>Guess the 5-letter word in 6 tries.</p>
+      <p><strong>Green</strong> means the letter is correct and in the right spot.</p>
+      <p><strong>Yellow</strong> means the letter is in the word but in the wrong spot.</p>
+      <p><strong>Gray</strong> means the letter is not in the word.</p>
+      <button id="closeDialogBtn" class="primary-btn">Got it</button>
+    </dialog>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
